@@ -280,6 +280,10 @@ window.TRANSLATIONS = {
     'travel.kigali.country': 'Rwanda',
     'travel.kigali.alt':
       'Cecilie mellem boderne i markedshallen i Kigali',
+    'travel.abudhabi.place': 'Abu Dhabi',
+    'travel.abudhabi.country': 'Forenede Arabiske Emirater',
+    'travel.abudhabi.alt':
+      'Cecilie og Esben foran præsidentpaladset Qasr Al Watan i Abu Dhabi',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
@@ -739,6 +743,10 @@ window.TRANSLATIONS = {
     'travel.kigali.country': 'Rwanda',
     'travel.kigali.alt':
       'Cecilie among the stalls in the market hall in Kigali',
+    'travel.abudhabi.place': 'Abu Dhabi',
+    'travel.abudhabi.country': 'United Arab Emirates',
+    'travel.abudhabi.alt':
+      'Cecilie and Esben in front of the Qasr Al Watan presidential palace in Abu Dhabi',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
