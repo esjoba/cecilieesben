@@ -291,7 +291,7 @@ window.TRANSLATIONS = {
     'travel.dubai.place': 'Dubai',
     'travel.dubai.country': 'Forenede Arabiske Emirater',
     'travel.dubai.alt':
-      'Cecilie og Esben med solbriller på i en træbåd på Dubai Creek',
+      'Cecilie og Esben ombord på en abra på Dubai Creek',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
@@ -762,7 +762,7 @@ window.TRANSLATIONS = {
     'travel.dubai.place': 'Dubai',
     'travel.dubai.country': 'United Arab Emirates',
     'travel.dubai.alt':
-      'Cecilie and Esben in sunglasses on a wooden boat on Dubai Creek',
+      'Cecilie and Esben aboard an abra on Dubai Creek',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
