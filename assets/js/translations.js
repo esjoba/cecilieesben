@@ -234,6 +234,10 @@ window.TRANSLATIONS = {
     'travel.budapest.alt':
       'Cecilie og Esben på en mur med udsigt over Donau og Budapest',
     'travel.kitzbuhel.country': 'Østrig',
+    'travel.brasov.place': 'Brașov',
+    'travel.brasov.country': 'Rumænien',
+    'travel.brasov.alt':
+      'Cecilie og Esben med udsigt over Brașovs røde tage og efterårsklædte bjerg',
     'travel.monza.place': 'Monza',
     'travel.monza.alt':
       'Cecilie og Esben på tribunen til Formel 1 på Monza',
@@ -701,6 +705,10 @@ window.TRANSLATIONS = {
     'travel.budapest.alt':
       'Cecilie and Esben on a wall overlooking the Danube and Budapest',
     'travel.kitzbuhel.country': 'Austria',
+    'travel.brasov.place': 'Brașov',
+    'travel.brasov.country': 'Romania',
+    'travel.brasov.alt':
+      'Cecilie and Esben above the red rooftops of Brașov, with the mountain in autumn colours',
     'travel.monza.place': 'Monza',
     'travel.monza.alt':
       'Cecilie and Esben in the grandstand at the Monza Formula 1 race',
