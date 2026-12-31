@@ -234,6 +234,10 @@ window.TRANSLATIONS = {
     'travel.budapest.alt':
       'Cecilie og Esben på en mur med udsigt over Donau og Budapest',
     'travel.kitzbuhel.country': 'Østrig',
+    'travel.brasov.place': 'Brașov',
+    'travel.brasov.country': 'Rumænien',
+    'travel.brasov.alt':
+      'Cecilie og Esben med udsigt over Brașovs røde tage og efterårsklædte bjerg',
     'travel.monza.place': 'Monza',
     'travel.monza.alt':
       'Cecilie og Esben på tribunen til Formel 1 på Monza',
@@ -280,6 +284,14 @@ window.TRANSLATIONS = {
     'travel.kigali.country': 'Rwanda',
     'travel.kigali.alt':
       'Cecilie mellem boderne i markedshallen i Kigali',
+    'travel.abudhabi.place': 'Abu Dhabi',
+    'travel.abudhabi.country': 'Forenede Arabiske Emirater',
+    'travel.abudhabi.alt':
+      'Cecilie og Esben foran præsidentpaladset Qasr Al Watan i Abu Dhabi',
+    'travel.dubai.place': 'Dubai',
+    'travel.dubai.country': 'Forenede Arabiske Emirater',
+    'travel.dubai.alt':
+      'Cecilie og Esben ombord på en abra på Dubai Creek',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
@@ -693,6 +705,10 @@ window.TRANSLATIONS = {
     'travel.budapest.alt':
       'Cecilie and Esben on a wall overlooking the Danube and Budapest',
     'travel.kitzbuhel.country': 'Austria',
+    'travel.brasov.place': 'Brașov',
+    'travel.brasov.country': 'Romania',
+    'travel.brasov.alt':
+      'Cecilie and Esben above the red rooftops of Brașov, with the mountain in autumn colours',
     'travel.monza.place': 'Monza',
     'travel.monza.alt':
       'Cecilie and Esben in the grandstand at the Monza Formula 1 race',
@@ -739,6 +755,14 @@ window.TRANSLATIONS = {
     'travel.kigali.country': 'Rwanda',
     'travel.kigali.alt':
       'Cecilie among the stalls in the market hall in Kigali',
+    'travel.abudhabi.place': 'Abu Dhabi',
+    'travel.abudhabi.country': 'United Arab Emirates',
+    'travel.abudhabi.alt':
+      'Cecilie and Esben in front of the Qasr Al Watan presidential palace in Abu Dhabi',
+    'travel.dubai.place': 'Dubai',
+    'travel.dubai.country': 'United Arab Emirates',
+    'travel.dubai.alt':
+      'Cecilie and Esben aboard an abra on Dubai Creek',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
