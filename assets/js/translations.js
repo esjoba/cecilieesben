@@ -284,6 +284,10 @@ window.TRANSLATIONS = {
     'travel.abudhabi.country': 'Forenede Arabiske Emirater',
     'travel.abudhabi.alt':
       'Cecilie og Esben foran præsidentpaladset Qasr Al Watan i Abu Dhabi',
+    'travel.dubai.place': 'Dubai',
+    'travel.dubai.country': 'Forenede Arabiske Emirater',
+    'travel.dubai.alt':
+      'Cecilie og Esben med solbriller på i en træbåd på Dubai Creek',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
@@ -747,6 +751,10 @@ window.TRANSLATIONS = {
     'travel.abudhabi.country': 'United Arab Emirates',
     'travel.abudhabi.alt':
       'Cecilie and Esben in front of the Qasr Al Watan presidential palace in Abu Dhabi',
+    'travel.dubai.place': 'Dubai',
+    'travel.dubai.country': 'United Arab Emirates',
+    'travel.dubai.alt':
+      'Cecilie and Esben in sunglasses on a wooden boat on Dubai Creek',
     'travel.srilanka.place': 'Udawalawe',
     'travel.srilanka.country': 'Sri Lanka',
     'travel.srilanka.alt':
